@@ -29,6 +29,7 @@ RUN set -euo pipefail \
 # Python
         python313-pip \
         python313-Jinja2 \
+        python313-jsonschema \
 # Others
         ca-certificates \
         git-core \
